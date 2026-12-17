@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tomate Agente</string>
+    <string name="accessibility_description">Permite ejecutar un toque en el centro de la pantalla solo cuando dices «salta» o «juega».</string>
+</resources>
